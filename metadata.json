@@ -1,0 +1,137 @@
+{
+  "model_terbaik": "Random Forest",
+  "skenario": "B (tanpa Health_condition)",
+  "fitur": [
+    "Gender",
+    "Age",
+    "Family_background",
+    "Relationship_status",
+    "Marital_status",
+    "Living_style",
+    "Current_semester",
+    "CGPA",
+    "Friend_circle",
+    "Cost_without_study",
+    "Home_division"
+  ],
+  "kategori": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Family_background": [
+      "Lower Middle class",
+      "Middle class",
+      "Rich class"
+    ],
+    "Relationship_status": [
+      "Complicated",
+      "In a Relationship",
+      "Single"
+    ],
+    "Marital_status": [
+      "Married",
+      "Separated",
+      "Unmarried"
+    ],
+    "Living_style": [
+      "Bachelor",
+      "Family"
+    ],
+    "Friend_circle": [
+      "No",
+      "Yes"
+    ],
+    "Home_division": [
+      "Barisal",
+      "Chittagong",
+      "Dhaka",
+      "Khulna",
+      "Mymensingh",
+      "Rajshahi",
+      "Rangpur",
+      "Sylhet"
+    ]
+  },
+  "rentang": {
+    "Age": {
+      "min": 17.0,
+      "max": 28.0,
+      "median": 23.0
+    },
+    "Current_semester": {
+      "min": 0.0,
+      "max": 13.0,
+      "median": 5.0
+    },
+    "CGPA": {
+      "min": 2.25,
+      "max": 4.0,
+      "median": 3.49
+    },
+    "Cost_without_study": {
+      "min": 0.0,
+      "max": 32000.0,
+      "median": 9500.0
+    }
+  },
+  "metrik_uji": {
+    "Accuracy": 0.6618,
+    "Precision": 0.4193,
+    "Recall": 0.6708,
+    "F1": 0.516,
+    "ROC AUC": 0.7268
+  },
+  "perbandingan": [
+    {
+      "Model": "Random Forest",
+      "CV Accuracy": 0.695,
+      "CV Precision": 0.4578,
+      "CV Recall": 0.7003,
+      "CV F1": 0.5532,
+      "CV ROC AUC": 0.755
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV Accuracy": 0.6371,
+      "CV Precision": 0.4036,
+      "CV Recall": 0.7253,
+      "CV F1": 0.5183,
+      "CV ROC AUC": 0.7214
+    },
+    {
+      "Model": "Naive Bayes",
+      "CV Accuracy": 0.5884,
+      "CV Precision": 0.3745,
+      "CV Recall": 0.7898,
+      "CV F1": 0.5081,
+      "CV ROC AUC": 0.6863
+    },
+    {
+      "Model": "Decision Tree",
+      "CV Accuracy": 0.6334,
+      "CV Precision": 0.398,
+      "CV Recall": 0.6899,
+      "CV F1": 0.5038,
+      "CV ROC AUC": 0.7127
+    },
+    {
+      "Model": "KNN",
+      "CV Accuracy": 0.7174,
+      "CV Precision": 0.467,
+      "CV Recall": 0.3455,
+      "CV F1": 0.3964,
+      "CV ROC AUC": 0.6875
+    }
+  ],
+  "confusion_matrix": [
+    [
+      430,
+      223
+    ],
+    [
+      79,
+      161
+    ]
+  ]
+}
