@@ -1,3 +1,4 @@
 # student-depression-klasifikasi
 
-## M. Ibnu - 2410010254
+- **Nama:** M. Ibnu
+- **NPM:** 2410010254
